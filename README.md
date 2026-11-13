@@ -12,8 +12,8 @@ aspiring-pentester | cybersecurity enthusiast
 
 - 🔐 Passionate about **ethical hacking** and penetration testing
 - 🏠 Running a home lab with **Kali Linux, Metasploitable & pfSense** since age 12
-- 🎯 Currently working through **TryHackMe — Hacker 101 path**
-- 🐍 Learning **Python** for security automation
+- 🎯 Currently working through **TryHackMe**
+- 🐍 Programming **Python** for security automation
 - 🇮🇹 Based in Italy
 
 ---
